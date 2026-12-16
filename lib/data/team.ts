@@ -9,7 +9,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
   {
     name: 'Natalie',
     email: 'natalie@luccilabs.xyz',
-    github: 'https://github.com/natalie-a-1/',
+    github: 'https://github.com/alberteinstein00/',
     image: '/nat-profile.png'
   },
   {
